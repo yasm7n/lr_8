@@ -13,6 +13,14 @@ std::vector<int> generateEvenNumbers(int start, int end) {
 }
 
 int main() {
+    // задаем диапазон от 1 до 10
+    std::vector<int> evenNubers = generateEvenNumbers(1, 10);
 
+    std::cout << "Четные числа в диапазоне: ";
+    for (int num : evenNubers) {
+        std::cout << num << " ";
+    }
+    std::cout << std::endl;
+    
     return 0;
 }
